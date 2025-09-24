@@ -1,0 +1,14 @@
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/bin/Debug/net8.0/GestioneDeEmpleados
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/bin/Debug/net8.0/GestioneDeEmpleados.deps.json
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/bin/Debug/net8.0/GestioneDeEmpleados.runtimeconfig.json
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/bin/Debug/net8.0/GestioneDeEmpleados.dll
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/bin/Debug/net8.0/GestioneDeEmpleados.pdb
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/obj/Debug/net8.0/GestioneDeEmpleados.GeneratedMSBuildEditorConfig.editorconfig
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/obj/Debug/net8.0/GestioneDeEmpleados.AssemblyInfoInputs.cache
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/obj/Debug/net8.0/GestioneDeEmpleados.AssemblyInfo.cs
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/obj/Debug/net8.0/GestioneDeEmpleados.csproj.CoreCompileInputs.cache
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/obj/Debug/net8.0/GestioneDeEmpleados.dll
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/obj/Debug/net8.0/refint/GestioneDeEmpleados.dll
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/obj/Debug/net8.0/GestioneDeEmpleados.pdb
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/obj/Debug/net8.0/GestioneDeEmpleados.genruntimeconfig.cache
+/home/Coder/RiderProjects/EjercicioSistemaEmpleados/GestioneDeEmpleados/obj/Debug/net8.0/ref/GestioneDeEmpleados.dll
